@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Quran Digital - Ngaji Online</title>
+    <title>Quran Digital - Al-Quran Futuristik</title>
     <meta name="description" content="ngaji kapanpun dimanapun dengan Quran Online">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -61,7 +61,8 @@
         .arabic-text {
             font-family: var(--font-arabic);
             direction: rtl;
-            line-height: 3.5; /* Increased line height */
+            /* PERUBAHAN: Jarak antar baris disesuaikan agar tidak terlalu renggang tapi tetap aman */
+            line-height: 2.8; 
             color: var(--text-primary);
         }
 
@@ -130,7 +131,8 @@
                 <span id="surah-name" class="font-semibold" style="color: var(--text-muted);"></span>
                 <span id="juz-number" class="font-semibold" style="color: var(--text-muted);"></span>
             </div>
-            <div id="quran-page" class="arabic-text text-3xl md:text-4xl text-right"></div>
+            <!-- PERUBAHAN: Ukuran font dikecilkan agar tidak tabrakan di mobile -->
+            <div id="quran-page" class="arabic-text text-2xl md:text-3xl text-right"></div>
             <div class="text-center mt-6 text-base font-semibold" style="color: var(--text-muted);">
                 <span id="page-number"></span>
             </div>
